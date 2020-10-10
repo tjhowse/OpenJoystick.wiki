@@ -7,3 +7,5 @@ Issues:
 * The host module will need to scan for guest modules on the bus to begin polling their values.
 
 We'll need a button to put a module into learn mode. Modules start up without I2C addresses with an LED indicating as such. When a module is connected and the learn mode button is pressed it will assume a static i2c address, 0x01 for example. The host will be continuously sending a "set id" command on this address with a unique ID. When the module in learn mode receives this message it stores the ID in EEPROM, along with the active inputs information. After this process is complete, either after a timeout, another button press, or a reboot, the learn mode LED stops blinking or changes colour or something.
+
+https://github.com/NicoHood/HID
